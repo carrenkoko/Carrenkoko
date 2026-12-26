@@ -1,4 +1,4 @@
-# Hi, I'm Carren Chepkorir, a Cybersecurity student in Nairobi, Kenya, learning ethical hacking and network security.
+# Hi, I'm Carren Chepkorir, a Cybersecurity student at Inceptor Institute of Technology in Nairobi, Kenya, learning ethical hacking and network security.
 ## Currently Learning
 - Linux
 - Networking
